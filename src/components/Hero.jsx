@@ -84,18 +84,18 @@ export default function HeroSection() {
   ];
 
   const techs = [
-    { name: "PHP", id: "postgres" }, 
-    { name: "Laravel", id: "laravel" },
-    { name: "CodeIgniter", id: "php" }, 
-    { name: "WordPress", id: "wordpress" },
-    { name: "JavaScript", id: "js" }, 
-    { name: "Node.js", id: "nodejs" },
-    { name: "Vue.js", id: "vue" }, 
+    { name: "Python", id: "python" },
+    { name: "JavaScript", id: "js" },
+    { name: "TypeScript", id: "ts" },
     { name: "React", id: "react" },
-    { name: "MySQL", id: "mysql" }, 
+    { name: "Next.js", id: "nextjs" },
+    { name: "Vue.js", id: "vue" },
+    { name: "Node.js", id: "nodejs" },
+    { name: "Laravel", id: "laravel" },
+    { name: "PHP", id: "php" },
     { name: "PostgreSQL", id: "postgres" },
-    { name: "Tailwind", id: "tailwind" }, 
-    { name: "Bootstrap", id: "bootstrap" },
+    { name: "MySQL", id: "mysql" },
+    { name: "Tailwind", id: "tailwind" },
   ];
 
   const contactInfo = [

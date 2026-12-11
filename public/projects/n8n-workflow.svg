@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#090D16"/>
+  <!-- Subtle grid -->
+  <path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200M240 0V800M480 0V800M720 0V800M960 0V800" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45"/>
+  <rect x="48" y="48" width="1104" height="704" rx="20" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="2"/>
+  <text x="90" y="102" fill="#4FD1C5" font-family="monospace" font-weight="700" font-size="15">AI WORKFLOW AUTOMATION · ACTIVE</text>
+  <rect x="920" y="76" width="190" height="36" rx="18" fill="#064E3B" stroke="#10B981"/>
+  <text x="945" y="99" fill="#34D399" font-family="sans-serif" font-weight="700" font-size="13">● 100% AUTOMATED</text>
+
+  <!-- Connecting lines -->
+  <path d="M310 340H390" stroke="#4FD1C5" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M620 340H700" stroke="#4FD1C5" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M840 340C890 340 890 245 930 245" stroke="#4FD1C5" stroke-width="3"/>
+  <path d="M840 340C890 340 890 445 930 445" stroke="#4FD1C5" stroke-width="3"/>
+
+  <!-- Node 1 -->
+  <rect x="90" y="265" width="220" height="150" rx="16" fill="#111827" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="110" y="288" width="44" height="44" rx="10" fill="#0284C7" fill-opacity="0.25"/>
+  <text x="122" y="317" fill="#38BDF8" font-family="sans-serif" font-weight="800" font-size="18">IN</text>
+  <text x="110" y="362" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="17">Email / Webhook</text>
+  <text x="110" y="388" fill="#94A3B8" font-family="monospace" font-size="12">New Lead &amp; PDF Trigger</text>
+
+  <!-- Node 2 -->
+  <rect x="390" y="265" width="230" height="150" rx="16" fill="#111827" stroke="#A855F7" stroke-width="2"/>
+  <rect x="410" y="288" width="44" height="44" rx="10" fill="#7E22CE" fill-opacity="0.25"/>
+  <text x="421" y="317" fill="#C084FC" font-family="sans-serif" font-weight="800" font-size="18">AI</text>
+  <text x="410" y="362" fill="#F8FAFC" font-family="sans-serif" font-weight="700" font-size="17">Claude AI Agent</text>
+  <text x="410" y="388" fill="#94A3B8" font-family="monospace" font-size="12">Parse JSON + Summarize</text>
+
+  <!-- Node 3 -->
+  <rect x="700" y="265" width="140" height="150" rx="16" fill="#111827" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="722" y="328" fill="#4FD1C5" font-family="sans-serif" font-weight="800" font-size="16">ROUTER</text>
+  <text x="722" y="356" fill="#94A3B8" font-family="monospace" font-size="12">Validate &amp;</text>
+  <text x="722" y="376" fill="#94A3B8" font-family="monospace" font-size="12">Format</text>
+
+  <!-- Node 4A -->
+  <rect x="930" y="180" width="180" height="125" rx="14" fill="#111827" stroke="#10B981" stroke-width="2"/>
+  <text x="950" y="222" fill="#34D399" font-family="sans-serif" font-weight="700" font-size="16">Google Sheets</text>
+  <text x="950" y="250" fill="#94A3B8" font-family="monospace" font-size="12">Append Clean Row</text>
+  <text x="950" y="276" fill="#4FD1C5" font-family="monospace" font-size="12">✓ Synced (0.4s)</text>
+
+  <!-- Node 4B -->
+  <rect x="930" y="380" width="180" height="125" rx="14" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+  <text x="950" y="422" fill="#FBBF24" font-family="sans-serif" font-weight="700" font-size="16">Slack / Telegram</text>
+  <text x="950" y="450" fill="#94A3B8" font-family="monospace" font-size="12">Instant Team Alert</text>
+  <text x="950" y="476" fill="#4FD1C5" font-family="monospace" font-size="12">✓ Sent (0.2s)</text>
+
+  <!-- Bottom Execution Log -->
+  <rect x="90" y="555" width="1020" height="145" rx="14" fill="#0B0F17" stroke="#1E293B"/>
+  <text x="120" y="592" fill="#94A3B8" font-family="monospace" font-size="13">EXECUTION LOG · LAST RUN: 1.2s · 0 ERRORS</text>
+  <text x="120" y="628" fill="#34D399" font-family="monospace" font-size="14">[OK] Extracted 14 fields from incoming PDF invoice &amp; lead form</text>
+  <text x="120" y="660" fill="#34D399" font-family="monospace" font-size="14">[OK] Updated CRM Sheet + Dispatched summary to Slack #sales-alerts</text>
+</svg>

@@ -55,12 +55,21 @@ export default function ProjectModal({ project, isDark, onClose }) {
                     </div>
 
                     <div className="mt-12 pt-8 border-t border-white/5">
-                        <a 
-                            href={project.link} target="_blank" rel="noreferrer"
-                            className="block w-full py-4 bg-[#4fd1c5] text-black text-center font-black text-[11px] uppercase tracking-widest hover:bg-white transition-colors"
-                        >
-                            Launch Live Site
-                        </a>
+                        {project.link ? (
+                            <a 
+                                href={project.link} target="_blank" rel="noreferrer"
+                                className="block w-full py-4 bg-[#4fd1c5] text-black text-center font-black text-[11px] uppercase tracking-widest hover:bg-white transition-colors"
+                            >
+                                Launch Live Site
+                            </a>
+                        ) : (
+                            <a 
+                                href="#home" onClick={onClose}
+                                className="block w-full py-4 bg-[#4fd1c5] text-black text-center font-black text-[11px] uppercase tracking-widest hover:bg-white transition-colors"
+                            >
+                                Request Similar Solution
+                            </a>
+                        )}
                     </div>
                 </div>
             </motion.div>

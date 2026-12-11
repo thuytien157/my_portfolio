@@ -9,101 +9,72 @@ const translations = {
         contact: "// contact",
         heroTitle: "Hi there! ",
         heroHighlight: "I'm Thuy Tien",
-        subtitle: "Web Developer",
-        featured: "Tech Stack & Tools",
+        subtitle: "AI Automation & Web Troubleshooter",
+        featured: "Tech Stack & Automation Tools",
         aboutTitle: "ABOUT",
         aboutSlides: [
             {
                 title: "FOCUS",
-                desc: "For me, coding is more than just a task—it's about creating value. I'm always exploring fresh concepts outside of work to keep my creative spark alive and bring something unique to every project I touch.",
+                desc: "I help founders, creators, and small businesses turn half-finished AI projects and repetitive manual tasks into smooth, production-ready systems.",
             },
             {
                 title: "SKILLS",
-                desc: "Armed with PHP, JavaScript, and modern frameworks, I enjoy building scalable systems from the ground up. I believe that true quality lies in clean code that’s as robust as it is efficient.",
+                desc: "From debugging Cursor, Lovable, and Bolt web apps to building Python, Make, and Google Apps Script workflows — I deliver clean, reliable code backed by real full-stack experience.",
             },
             {
-                title: "VISION",
-                desc: "I’m on a mission to bridge the gap between complex logic and beautiful design. My next big step? Diving into AI to build smarter applications and keep pushing the boundaries of what's possible.",
+                title: "DELIVERY",
+                desc: "Fast turnaround, clear communication, and zero guesswork. Every script, API integration, and deployment is tested end-to-end with setup docs so you can run it immediately.",
             }
         ],
-        projectsTitle: "// PROJECTS",
+        projectsTitle: "// CASE STUDIES",
         projects: [
             {
                 id: "p1",
-                title: "ShopGrid",
-                subtitle: "E-commerce Website",
-                image: "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750911/full_home.jpg",
+                title: "AI App Rescue & Deploy",
+                subtitle: "Bug Fixing · API · Vercel",
+                image: "/projects/ai-bug-fix.svg",
                 gallery: [
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750911/full_home.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/detail_product.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773751662/screencapture-shopgrid-vue-netlify-app-product-detail-quan-dai-unisex-ong-rong-lung-thun-varsity-sportive-black-s-1-2026-03-17-19_47_19.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/add_address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750909/cart.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750909/checkout.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/mail_confirm.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/review_personal.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/order_detail.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/edit_order_detail_address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/reason.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/form_review.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/dashboard.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/admin_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/add_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750879/edit_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/add_attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/edit_attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773751435/category.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750879/add_category.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/admin_users.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/admin_reviews.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750874/admin_review.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750874/review_detail.png",
+                    "/projects/ai-bug-fix.svg"
                 ],
-                description: "A comprehensive e-commerce platform featuring automated email queues, and advanced product variant management. Designed with a focus on seamless user experience and robust administrative control.",
-                tags: ["Laravel", "Vue.js", "MySQL", "Pusher"],
-                link: "https://shopgrid.tieenz.site"
+                description: "Rescued a stalled Next.js & Supabase SaaS prototype built with Cursor/Lovable. Fixed infinite auth redirect loops, secured exposed .env API keys, repaired Stripe webhook signature verification, and deployed cleanly to Vercel with a custom domain.",
+                tags: ["Next.js", "Supabase", "Stripe API", "Vercel", "Bug Fix"],
+                link: ""
             },
             {
                 id: "p2",
-                title: "Donezo",
-                subtitle: "Task & Project Management",
-                image: "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-login-2026-03-17-19_56_21.jpg",
+                title: "AI Lead & Invoice Pipeline",
+                subtitle: "Make.com · Claude AI · Google Sheets",
+                image: "/projects/n8n-workflow.svg",
                 gallery: [
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-forgot-password-2026-03-17-20_01_26.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-home-2026-03-17-20_00_03.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-projects-1-2026-03-17-20_00_39.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-1-tasks-2026-03-17-19_58_11.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-projects-1-tasks-1-2026-03-17-19_59_01.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-1-tasks-2026-03-17-19_58_25.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-new-2026-03-17-19_57_54.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-projects-1-overview-2026-03-17-20_00_52.jpg",
-
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-home-2026-03-17-20_00_18.jpg",
+                    "/projects/n8n-workflow.svg"
                 ],
-                description: "A collaborative task management tool with real-time updates via Pusher. It supports team invitations, detailed task history tracking, and a seamless light/dark mode experience for enhanced productivity.",
-                tags: ["Laravel", "Vue.js", "Pusher", "Real-time", "MySQL"],
-                link: "https://donezo-vue.netlify.app"
+                description: "Built an automated workflow triggered by incoming client emails and PDF invoices. Uses Claude AI to extract structured JSON fields, validates totals, appends clean rows into Google Sheets CRM, and dispatches instant Slack/Telegram alerts.",
+                tags: ["Make.com", "Python", "Claude API", "Google Sheets", "Webhooks"],
+                link: ""
             },
-            // {
-            //     id: "p3",
-            //     title: "ZEN TASKER",
-            //     subtitle: "Minimalist Productivity Tool",
-            //     image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1000",
-            //     gallery: [
-            //         "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1000",
-            //         "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1000"
-            //     ],
-            //     description: "A productivity app focusing on cognitive ease and deep work, featuring a custom-built pomodoro timer and habit tracker.",
-            //     tags: ["Next.js", "Tailwind", "Supabase"],
-            //     link: "https://zentasker.app"
-            // }
+            {
+                id: "p3",
+                title: "Python Batch Media & Data Bot",
+                subtitle: "Python · FFmpeg · Automation",
+                image: "/projects/python-media-bot.svg",
+                gallery: [
+                    "/projects/python-media-bot.svg"
+                ],
+                description: "Developed a one-click Python automation pipeline that fetches records via REST API, cleans and exports Excel reports, and batch-renders vertical 9:16 short videos with synced AI voiceover and burned-in .srt subtitles—saving 12+ hours weekly.",
+                tags: ["Python", "FFmpeg", "Pandas", "AI Voiceover", "Automation"],
+                link: ""
+            }
         ],
         experienceTitle: "EXPERIENCE",
 experienceBg: "HISTORY",
 experienceItems: [
+    {
+        year: "2026 – PRESENT",
+        role: "AI Automation & Web Troubleshooter",
+        company: "FREELANCE / FIVERR",
+        description: "Helping founders and creators debug AI-generated web apps (Cursor, Lovable, Bolt), integrate third-party APIs, deploy to Vercel/Render, and build custom Make and Python automation workflows.",
+        tech: ["Python", "Make.com", "Next.js", "API Integration"]
+    },
     {
         year: "MAR 2026 – PRESENT",
         role: "Full-stack Developer",
@@ -149,101 +120,72 @@ experienceItems: [
         contact: "// liên hệ",
         heroTitle: "Xin chào! ",
         heroHighlight: "Mình là Thủy Tiên ",
-        subtitle: "Lập trình viên Web",
-        featured: "Công nghệ sử dụng",
+        subtitle: "Chuyên gia Tự động hóa AI & Sửa lỗi Web",
+        featured: "Công nghệ & Công cụ tự động hóa",
         aboutTitle: "VỀ TÔI",
         aboutSlides: [
             {
                 title: "TẬP TRUNG",
-                desc: "Trong công việc, mình không chỉ tập trung vào code mà còn tìm cách tối ưu trải nghiệm. Ngoài giờ làm, mình thường xuyên 'vọc vạch' những ý tưởng mới lạ để việc lập trình luôn là một hành trình đầy cảm hứng mỗi ngày.",
+                desc: "Mình giúp các founder, nhà sáng tạo nội dung và doanh nghiệp nhỏ biến những dự án AI đang làm dở hoặc tác vụ thủ công lặp lại thành hệ thống chạy ổn định thực tế.",
             },
             {
                 title: "KỸ NĂNG",
-                desc: "Với nền tảng từ PHP đến JavaScript, mình thích xây dựng mọi thứ từ gốc để đảm bảo hệ thống vừa chạy mượt, vừa dễ phát triển sau này. Đối với mình, một ứng dụng tốt phải là một ứng dụng 'sạch' từ bên trong.",
+                desc: "Từ sửa lỗi web app tạo bằng Cursor, Lovable, Bolt đến xây dựng luồng tự động hóa bằng Python, Make và Google Apps Script — mọi giải pháp đều dựa trên nền tảng lập trình Full-stack thực chiến.",
             },
             {
-                title: "MỤC TIÊU",
-                desc: "Mình muốn kể những câu chuyện thú vị thông qua dòng code, nơi logic khô khan gặp gỡ những thiết kế tinh tế. Sắp tới, mình dự định chinh phục thêm nhiều công nghệ khác để làm cho các sản phẩm của mình trở nên thông minh và cá tính hơn.",
+                title: "CAM KẾT",
+                desc: "Xử lý nhanh, trao đổi rõ ràng và kiểm thử kỹ từ đầu đến cuối. Mỗi script, API hay bản deploy bàn giao đều kèm hướng dẫn sử dụng chi tiết để khách dùng được ngay.",
             }
         ],
-        projectsTitle: "// DỰ ÁN",
+        projectsTitle: "// DỰ ÁN TIÊU BIỂU",
         projects: [
             {
                 id: "p1",
-                title: "ShopGrid",
-                subtitle: "Website Thương mại điện tử",
-                image: "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750911/full_home.jpg",
+                title: "AI App Rescue & Deploy",
+                subtitle: "Fix Bug · API · Vercel",
+                image: "/projects/ai-bug-fix.svg",
                 gallery: [
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750911/full_home.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/detail_product.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773751662/screencapture-shopgrid-vue-netlify-app-product-detail-quan-dai-unisex-ong-rong-lung-thun-varsity-sportive-black-s-1-2026-03-17-19_47_19.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750910/add_address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750909/cart.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750909/checkout.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/mail_confirm.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/review_personal.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/order_detail.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/edit_order_detail_address.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/reason.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/form_review.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/dashboard.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/admin_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750878/add_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750879/edit_products.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/add_attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750877/edit_attribute.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773751435/category.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750879/add_category.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750876/admin_users.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750875/admin_reviews.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750874/admin_review.png",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773750874/review_detail.png",
+                    "/projects/ai-bug-fix.svg"
                 ],
-                description: "Nền tảng thương mại điện tử toàn diện với hệ thống hàng đợi email tự động, quản lý biến thể sản phẩm (size/color). Dự án tập trung tối ưu trải nghiệm mua sắm và hệ thống quản trị nội bộ mạnh mẽ.",
-                tags: ["Laravel", "Vue.js", "MySQL", "Pusher"],
-                link: "https://shopgrid.tieenz.site"
+                description: "Khắc phục hoàn toàn lỗi cho web SaaS Next.js & Supabase được tạo từ Cursor/Lovable: sửa vòng lặp đăng nhập, bảo mật biến môi trường .env, sửa webhook thanh toán Stripe và deploy thành công lên Vercel với tên miền riêng.",
+                tags: ["Next.js", "Supabase", "Stripe API", "Vercel", "Bug Fix"],
+                link: ""
             },
             {
                 id: "p2",
-                title: "Donezo",
-                subtitle: "Quản lý công việc & Dự án",
-                image: "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-login-2026-03-17-19_56_21.jpg",
+                title: "AI Lead & Invoice Pipeline",
+                subtitle: "Make.com · Claude AI · Google Sheets",
+                image: "/projects/n8n-workflow.svg",
                 gallery: [
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-forgot-password-2026-03-17-20_01_26.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-home-2026-03-17-20_00_03.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752634/screencapture-donezo-vue-netlify-app-projects-1-2026-03-17-20_00_39.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-1-tasks-2026-03-17-19_58_11.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-projects-1-tasks-1-2026-03-17-19_59_01.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-1-tasks-2026-03-17-19_58_25.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752636/screencapture-donezo-vue-netlify-app-projects-new-2026-03-17-19_57_54.jpg",
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-projects-1-overview-2026-03-17-20_00_52.jpg",
-
-                    "https://res.cloudinary.com/daqhc6id1/image/upload/v1773752635/screencapture-donezo-vue-netlify-app-home-2026-03-17-20_00_18.jpg",
+                    "/projects/n8n-workflow.svg"
                 ],
-                description: "Công cụ quản lý công việc nhóm với tính năng cập nhật lịch sử thời gian thực qua Pusher. Hỗ trợ mời thành viên, quản lý deadline chặt chẽ và tích hợp chế độ sáng/tối giúp tối ưu hóa không gian làm việc.",
-                tags: ["Laravel", "Vue.js", "Pusher", "Real-time", "MySQL"],
-                link: "https://donezo-vue.netlify.app"
+                description: "Xây dựng quy trình tự động nhận email khách hàng và hóa đơn PDF, dùng Claude AI trích xuất dữ liệu chuẩn JSON, tự động đồng bộ vào Google Sheets CRM và gửi cảnh báo tức thì qua Slack/Telegram.",
+                tags: ["Make.com", "Python", "Claude API", "Google Sheets", "Webhooks"],
+                link: ""
             },
-            // {
-            //     id: "p3",
-            //     title: "ZEN TASKER",
-            //     subtitle: "Công cụ làm việc tối giản",
-            //     image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1000",
-            //     gallery: [
-            //         "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1000",
-            //         "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1000"
-            //     ],
-            //     description: "Ứng dụng tăng năng suất tập trung vào sự tối giản và khả năng tập trung sâu, tích hợp bộ đếm Pomodoro và theo dõi thói quen.",
-            //     tags: ["Next.js", "Tailwind", "Supabase"],
-            //     link: "https://zentasker.app"
-            // }
+            {
+                id: "p3",
+                title: "Python Batch Media & Data Bot",
+                subtitle: "Python · FFmpeg · Automation",
+                image: "/projects/python-media-bot.svg",
+                gallery: [
+                    "/projects/python-media-bot.svg"
+                ],
+                description: "Phát triển script Python chạy 1 chạm tự động kéo dữ liệu từ REST API xuất báo cáo Excel sạch, đồng thời render hàng loạt video dọc 9:16 kèm giọng đọc AI và phụ đề .srt khớp timing — tiết kiệm hơn 12 giờ làm tay mỗi tuần.",
+                tags: ["Python", "FFmpeg", "Pandas", "AI Voiceover", "Automation"],
+                link: ""
+            }
         ],
         experienceTitle: "KINH NGHIỆM",
 experienceBg: "LỊCH SỬ",
 experienceItems: [
+    {
+        year: "2026 – HIỆN TẠI",
+        role: "Chuyên gia Tự động hóa AI & Sửa lỗi Web",
+        company: "FREELANCE / FIVERR",
+        description: "Hỗ trợ khách hàng sửa lỗi web/app tạo từ AI (Cursor, Lovable, Bolt), tích hợp API bên thứ ba, deploy lên Vercel/Render và xây dựng quy trình tự động hóa bằng Python và Make.",
+        tech: ["Python", "Make.com", "Next.js", "API Integration"]
+    },
     {
         year: "THG 03/2026 – HIỆN TẠI",
         role: "Lập trình viên Full-stack",
