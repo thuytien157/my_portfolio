@@ -13,8 +13,8 @@ export default function ProjectModal({ project, isDark, onClose }) {
                 className={`relative w-full max-w-6xl h-full md:h-[85vh] flex flex-col md:flex-row shadow-2xl overflow-hidden rounded-sm ${isDark ? "bg-[#111] text-white" : "bg-white text-black"}`}
                 onClick={(e) => e.stopPropagation()}
             >
-                <button onClick={onClose} className="absolute top-6 right-6 z-[60] mix-blend-difference hover:rotate-90 transition-transform">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                <button onClick={onClose} aria-label="Close modal" className="absolute top-4 right-4 z-[60] p-2 rounded-full bg-black/70 text-white hover:bg-[#4fd1c5] hover:text-black transition-all">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M18 6L6 18M6 6l12 12"/></svg>
                 </button>
 
                 <div className="w-full md:w-[60%] h-1/2 md:h-full overflow-y-auto scrollbar-hide bg-black/20">
@@ -26,7 +26,7 @@ export default function ProjectModal({ project, isDark, onClose }) {
                     <div className="h-20" />
                 </div>
 
-                <div className="w-full md:w-[40%] h-1/2 md:h-full p-8 md:p-12 flex flex-col justify-between overflow-y-auto border-l border-white/5">
+                <div className="w-full md:w-[40%] h-1/2 md:h-full p-6 md:p-10 flex flex-col justify-between overflow-y-auto border-t md:border-t-0 md:border-l border-white/5">
                     <div className="space-y-8">
                         <div>
                             <span className="text-[#4fd1c5] text-[10px] font-black tracking-[0.4em] uppercase">Project Detail</span>

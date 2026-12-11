@@ -127,7 +127,7 @@ export default function HeroSection() {
           <motion.h1 
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className={`text-5xl md:text-[90px] font-black tracking-tighter leading-none text-center mb-8 transition-colors ${isDark ? "text-white" : "text-slate-900"}`}
+            className={`text-4xl sm:text-6xl md:text-[84px] font-black tracking-tighter leading-none text-center mb-8 transition-colors ${isDark ? "text-white" : "text-slate-900"}`}
           >
             {t("heroTitle")}
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-[#4fd1c5] to-[#38b2ac] drop-shadow-sm">
@@ -154,7 +154,7 @@ export default function HeroSection() {
           className="w-full max-w-4xl"
         >
           <div className={`p-1 rounded-[2.5rem] ${isDark ? "bg-gradient-to-b from-white/10 to-transparent" : "bg-gradient-to-b from-black/5 to-transparent shadow-2xl"}`}>
-            <div className={`p-8 md:p-10 rounded-[2.4rem] ${isDark ? "bg-[#0d1117]" : "bg-white"}`}>
+            <div className={`p-6 sm:p-8 md:p-10 rounded-[2rem] sm:rounded-[2.4rem] ${isDark ? "bg-[#0d1117]" : "bg-white"}`}>
               <div className="flex items-center gap-4 mb-10">
                 <Code2 className="text-[#4fd1c5]" />
                 <h2 className={`text-xs font-black uppercase tracking-[0.4em] ${isDark ? "text-white/80" : "text-slate-900"}`}>
@@ -169,7 +169,7 @@ export default function HeroSection() {
                     <div className={`p-3 rounded-2xl border transition-all duration-300 ${isDark ? "bg-white/[0.02] border-white/5 group-hover:bg-white/[0.08]" : "bg-slate-50 border-black/5 group-hover:bg-white group-hover:shadow-xl"}`}>
                       <img src={`https://skillicons.dev/icons?i=${tech.id}`} className="w-7 h-7 object-contain" alt={tech.name} />
                     </div>
-                    <span className={`text-[7px] font-black uppercase tracking-widest opacity-40 group-hover:opacity-100 ${isDark ? "text-white" : "text-slate-900"}`}>
+                    <span className={`text-[10px] font-black uppercase tracking-wider text-center opacity-60 group-hover:opacity-100 ${isDark ? "text-white" : "text-slate-900"}`}>
                       {tech.name}
                     </span>
                   </motion.div>

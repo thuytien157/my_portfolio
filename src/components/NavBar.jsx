@@ -21,6 +21,7 @@ export default function Navbar() {
   // Cập nhật href khớp với ID bên App.jsx
   const navLinks = [
     { name: t("home"), href: "#home" },
+    { name: t("services"), href: "#services" },
     { name: t("about"), href: "#about" },
     { name: t("work"), href: "#work" },
     { name: t("experience"), href: "#experience" },

@@ -3,27 +3,82 @@ import { createContext, useContext, useState } from "react";
 const translations = {
     en: {
         home: "// home",
-        about: "// about me",
-        work: "// projects",
-        experience: "// experience",
+        services: "// services",
+        about: "// workflow",
+        work: "// case studies",
+        experience: "// background",
         contact: "// contact",
         heroTitle: "Hi there! ",
         heroHighlight: "I'm Thuy Tien",
         subtitle: "AI Automation & Web Troubleshooter",
         featured: "Tech Stack & Automation Tools",
-        aboutTitle: "ABOUT",
+        servicesEyebrow: "WHAT I CAN DO FOR YOU",
+        servicesTitle: "// SERVICES",
+        servicesSubtitle: "Clear scope, fast turnaround, and tested results—built for founders, creators, and small businesses.",
+        servicesItems: [
+            {
+                title: "AI App Rescue & Bug Fixing",
+                turnaround: "24h Turnaround",
+                desc: "Stuck at 80% with Cursor, Lovable, or Bolt? I jump into your codebase, fix broken logic, auth, and database rules so your app runs smoothly.",
+                bullets: [
+                    "Fix React / Next.js / Vue / Python bugs",
+                    "Repair Supabase auth & RLS database policies",
+                    "Clean up exposed .env keys & build errors"
+                ]
+            },
+            {
+                title: "Python & Make Automation",
+                turnaround: "1–3 Days",
+                desc: "Eliminate repetitive manual work with custom scripts and automated workflows that sync your sheets, emails, and reports automatically.",
+                bullets: [
+                    "Python scripts for Excel, CSV & web scraping",
+                    "Make.com + Claude AI + Google Sheets pipelines",
+                    "Delivered with 1-click run script & setup guide"
+                ]
+            },
+            {
+                title: "API Integration & Deploy",
+                turnaround: "24–48h",
+                desc: "Connect third-party APIs cleanly and take your project from localhost to a live production URL with custom domain.",
+                bullets: [
+                    "Stripe payments, webhooks & OpenAI/Claude API",
+                    "Deploy frontend & backend to Vercel, Netlify, Render",
+                    "Google Apps Script & Slack/Telegram alerts"
+                ]
+            },
+            {
+                title: "AI Video & Voiceover Pipelines",
+                turnaround: "1–2 Days",
+                desc: "Turn scripts or raw clips into polished faceless videos, Shorts, and Reels with natural AI voiceovers and synced dynamic subtitles.",
+                bullets: [
+                    "FFmpeg batch video & audio processing",
+                    "Synced AI voiceover + background SFX mixing",
+                    "Clean .srt or burned-in dynamic captions"
+                ]
+            }
+        ],
+        servicesCta: {
+            title: "Not sure if your bug or workflow can be fixed?",
+            desc: "Send your repo link, error screenshot, or task idea first — I will check it for free before you place an order.",
+            button: "Contact Me Now"
+        },
+        aboutEyebrow: "HOW WE WORK TOGETHER",
+        aboutTitle: "WORKFLOW",
         aboutSlides: [
             {
-                title: "FOCUS",
-                desc: "I help founders, creators, and small businesses turn half-finished AI projects and repetitive manual tasks into smooth, production-ready systems.",
+                stepLabel: "Share Your Issue or Idea",
+                title: "1. SEND DETAILS",
+                desc: "Send your GitHub repo, error screenshot, or workflow goal. No need to know technical terms—just explain what is broken or what you want automated.",
             },
             {
-                title: "SKILLS",
-                desc: "From debugging Cursor, Lovable, and Bolt web apps to building Python, Make, and Google Apps Script workflows — I deliver clean, reliable code backed by real full-stack experience.",
+                stepLabel: "Free Quick Check",
+                title: "2. FREE REVIEW",
+                desc: "Before you spend anything, I inspect the issue to confirm I can solve it cleanly and give you a clear timeline and fixed scope.",
             },
             {
-                title: "DELIVERY",
-                desc: "Fast turnaround, clear communication, and zero guesswork. Every script, API integration, and deployment is tested end-to-end with setup docs so you can run it immediately.",
+                stepLabel: "Fix, Test & Handover",
+                title: "3. CLEAN DELIVERY",
+                desc: "You get working, tested code or a live deployed app—plus a short walkthrough and setup guide so you can run everything with zero stress.",
             }
         ],
         projectsTitle: "// CASE STUDIES",
@@ -65,8 +120,8 @@ const translations = {
                 link: ""
             }
         ],
-        experienceTitle: "EXPERIENCE",
-experienceBg: "HISTORY",
+        experienceTitle: "BACKGROUND",
+experienceBg: "PROOF",
 experienceItems: [
     {
         year: "2026 – PRESENT",
@@ -76,65 +131,99 @@ experienceItems: [
         tech: ["Python", "Make.com", "Next.js", "API Integration"]
     },
     {
-        year: "MAR 2026 – PRESENT",
-        role: "Full-stack Developer",
+        year: "2025 – 2026",
+        role: "Full-stack & Backend Developer",
         company: "ASIA DIGITALIZATION",
-        description: "Recruitment System (CollabXP): Implemented full multi-language support (EN/VI). Developed recruitment dashboards with real-time statistics. Designed task dependency logic and integrated automated interview scheduling with email calendars.",
-        tech: ["Laravel", "MySQL", "Ant Design", "Full-stack"]
+        description: "Built and maintained production enterprise systems (CollabXP Recruitment, Rainscale CRM, MM Mega Market, Menas POS). Handled RESTful APIs, Elasticsearch search, Excel import/validation, automated email/SMS workflows, and VietQR payments.",
+        tech: ["Laravel", "Vue.js", "MySQL", "Elasticsearch"]
     },
     {
-        year: "JAN 2026 – MAR 2026",
-        role: "Backend Developer",
+        year: "2025",
+        role: "Web & API Integration Developer",
         company: "ASIA DIGITALIZATION",
-        description: "Rainscale CRM (Customer Service): Implemented Elasticsearch to optimize ticket indexing and retrieval speed. Developed event-driven SMS alerts (SLA, status) and designed Survey nodes for automated support workflows.",
-        tech: ["CodeIgniter 3", "Elasticsearch", "MySQL", "eSMS"]
-    },
-    {
-        year: "NOV 2025 – JAN 2026",
-        role: "Backend Developer",
-        company: "ASIA DIGITALIZATION",
-        description: "MM Mega Market Promotion: Designed RESTful APIs and managed product labels via Excel import/validation. Executed data mapping with Elasticsearch and optimized display priority logic for complex promotional campaigns.",
-        tech: ["Laravel", "Vue.js", "AWS", "Elasticsearch"]
-    },
-    {
-        year: "SEP 2025 – DEC 2025",
-        role: "PHP Developer",
-        company: "ASIA DIGITALIZATION",
-        description: "Menas POS System: Developed employee management with PIN-based auth (RBAC). Integrated barcode scanning for real-time order recovery. Implemented automated VietQR generation and direct invoice printing.",
-        tech: ["Laravel", "jQuery", "MySQL", "VietQR"]
-    },
-    {
-        year: "JUL 2025 – SEP 2025",
-        role: "WordPress Developer",
-        company: "ASIA DIGITALIZATION",
-        description: "Booking & Corporate Web (Amory, KLIC): Designed custom themes and implemented advanced booking logic. Developed a real-time currency converter and automated data synchronization to Google Sheets.",
+        description: "Delivered custom booking and corporate websites (Amory, KLIC) with real-time currency conversion and automated customer data synchronization to Google Sheets.",
         tech: ["WordPress", "PHP", "JavaScript", "Google API"]
     }
 ]
     },
     vi: {
         home: "// trang chủ",
-        about: "// về tôi",
+        services: "// dịch vụ",
+        about: "// quy trình",
         work: "// dự án",
-        experience: "// kinh nghiệm",
+        experience: "// nền tảng",
         contact: "// liên hệ",
         heroTitle: "Xin chào! ",
         heroHighlight: "Mình là Thủy Tiên ",
         subtitle: "Chuyên gia Tự động hóa AI & Sửa lỗi Web",
         featured: "Công nghệ & Công cụ tự động hóa",
-        aboutTitle: "VỀ TÔI",
+        servicesEyebrow: "DỊCH VỤ NHẬN LÀM",
+        servicesTitle: "// DỊCH VỤ",
+        servicesSubtitle: "Phạm vi rõ ràng, xử lý nhanh và kiểm thử kỹ — tối ưu cho founder, creator và chủ shop.",
+        servicesItems: [
+            {
+                title: "Sửa lỗi & Cứu Web/App từ AI",
+                turnaround: "Xử lý trong 24h",
+                desc: "Làm dở app bằng Cursor, Lovable hay Bolt rồi bị kẹt bug? Mình vào trực tiếp code sửa lỗi logic, đăng nhập và database để chạy mượt.",
+                bullets: [
+                    "Fix bug React / Next.js / Vue / Python",
+                    "Sửa lỗi Supabase Auth & phân quyền RLS",
+                    "Bảo mật key .env & sửa lỗi build deploy"
+                ]
+            },
+            {
+                title: "Tự động hóa bằng Python & Make",
+                turnaround: "1–3 ngày",
+                desc: "Loại bỏ việc lặp đi lặp lại bằng script Python và workflow tự động đồng bộ Sheet, email và báo cáo.",
+                bullets: [
+                    "Script Python xử lý Excel, CSV & cào dữ liệu",
+                    "Quy trình Make.com + Claude AI + Google Sheets",
+                    "Đóng gói chạy 1 chạm kèm hướng dẫn chi tiết"
+                ]
+            },
+            {
+                title: "Tích hợp API & Deploy lên mạng",
+                turnaround: "24–48h",
+                desc: "Kết nối API bên thứ ba sạch sẽ và đưa web từ máy cá nhân lên tên miền thật chạy ổn định.",
+                bullets: [
+                    "Thanh toán Stripe, Webhook & OpenAI/Claude API",
+                    "Deploy lên Vercel, Netlify, Render",
+                    "Google Apps Script & cảnh báo Slack/Telegram"
+                ]
+            },
+            {
+                title: "Quy trình Video AI & Lồng tiếng",
+                turnaround: "1–2 ngày",
+                desc: "Biến kịch bản hoặc video thô thành video Faceless / Shorts / Reels hoàn chỉnh với giọng đọc AI mượt và phụ đề khớp nhịp.",
+                bullets: [
+                    "Xử lý video & âm thanh hàng loạt bằng FFmpeg",
+                    "Ghép giọng đọc AI + hiệu ứng âm thanh (SFX)",
+                    "Xuất phụ đề .srt hoặc chạy chữ động"
+                ]
+            }
+        ],
+        servicesCta: {
+            title: "Chưa chắc lỗi hoặc ý tưởng của bạn có làm được không?",
+            desc: "Cứ gửi trước link GitHub, ảnh chụp lỗi hoặc mô tả — mình kiểm tra miễn phí rồi bạn mới cần đặt đơn.",
+            button: "Liên hệ ngay"
+        },
+        aboutEyebrow: "QUY TRÌNH LÀM VIỆC",
+        aboutTitle: "QUY TRÌNH",
         aboutSlides: [
             {
-                title: "TẬP TRUNG",
-                desc: "Mình giúp các founder, nhà sáng tạo nội dung và doanh nghiệp nhỏ biến những dự án AI đang làm dở hoặc tác vụ thủ công lặp lại thành hệ thống chạy ổn định thực tế.",
+                stepLabel: "Gửi lỗi hoặc yêu cầu",
+                title: "1. GỬI THÔNG TIN",
+                desc: "Bạn chỉ cần gửi link repo, ảnh chụp lỗi hoặc mô tả việc muốn tự động hóa — không cần phải rành thuật ngữ kỹ thuật.",
             },
             {
-                title: "KỸ NĂNG",
-                desc: "Từ sửa lỗi web app tạo bằng Cursor, Lovable, Bolt đến xây dựng luồng tự động hóa bằng Python, Make và Google Apps Script — mọi giải pháp đều dựa trên nền tảng lập trình Full-stack thực chiến.",
+                stepLabel: "Kiểm tra miễn phí",
+                title: "2. CHECK MIỄN PHÍ",
+                desc: "Trước khi bạn trả tiền, mình xem qua vấn đề để chắc chắn xử lý được gọn gàng rồi mới báo thời gian và chi phí rõ ràng.",
             },
             {
-                title: "CAM KẾT",
-                desc: "Xử lý nhanh, trao đổi rõ ràng và kiểm thử kỹ từ đầu đến cuối. Mỗi script, API hay bản deploy bàn giao đều kèm hướng dẫn sử dụng chi tiết để khách dùng được ngay.",
+                stepLabel: "Bàn giao sạch sẽ",
+                title: "3. GIAO HÀNG & DOCS",
+                desc: "Bạn nhận code/hệ thống đã test chạy thật hoặc web đã deploy lên mạng, kèm hướng dẫn sử dụng chi tiết từng bước.",
             }
         ],
         projectsTitle: "// DỰ ÁN TIÊU BIỂU",
@@ -176,8 +265,8 @@ experienceItems: [
                 link: ""
             }
         ],
-        experienceTitle: "KINH NGHIỆM",
-experienceBg: "LỊCH SỬ",
+        experienceTitle: "NỀN TẢNG",
+experienceBg: "KINH NGHIỆM",
 experienceItems: [
     {
         year: "2026 – HIỆN TẠI",
@@ -187,38 +276,17 @@ experienceItems: [
         tech: ["Python", "Make.com", "Next.js", "API Integration"]
     },
     {
-        year: "THG 03/2026 – HIỆN TẠI",
-        role: "Lập trình viên Full-stack",
+        year: "2025 – 2026",
+        role: "Lập trình viên Full-stack & Backend",
         company: "ASIA DIGITALIZATION",
-        description: "Hệ thống Quản lý Tuyển dụng (CollabXP): Triển khai hỗ trợ đa ngôn ngữ (Anh/Việt). Thiết kế Dashboard thống kê thời gian thực và logic phụ thuộc tác vụ (Task dependency). Tích hợp lịch hẹn phỏng vấn tự động qua Email.",
-        tech: ["Laravel", "MySQL", "Ant Design", "Full-stack"]
+        description: "Xây dựng và vận hành nhiều hệ thống doanh nghiệp thực tế (CollabXP Recruitment, Rainscale CRM, MM Mega Market, Menas POS): thiết kế RESTful API, tìm kiếm Elasticsearch, xử lý nhập/kiểm tra Excel, tự động hóa Email/SMS và thanh toán VietQR.",
+        tech: ["Laravel", "Vue.js", "MySQL", "Elasticsearch"]
     },
     {
-        year: "THG 01/2026 – THG 03/2026",
-        role: "Lập trình viên Backend",
+        year: "2025",
+        role: "Lập trình viên Web & Tích hợp API",
         company: "ASIA DIGITALIZATION",
-        description: "Rainscale CRM (Phân hệ CS): Triển khai Elasticsearch tối ưu hóa tốc độ tra cứu Ticket. Phát triển thông báo SMS tự động theo sự kiện (SLA, trạng thái) và tích hợp các Survey node vào quy trình tự động hóa (Workflow).",
-        tech: ["CodeIgniter 3", "Elasticsearch", "MySQL", "eSMS"]
-    },
-    {
-        year: "THG 11/2025 – THG 01/2026",
-        role: "Lập trình viên Backend",
-        company: "ASIA DIGITALIZATION",
-        description: "Hệ thống Khuyến mãi MM Mega Market: Thiết kế RESTful API và quản lý nhãn sản phẩm qua Excel. Thực thi ánh xạ dữ liệu Elasticsearch và tối ưu hóa logic ưu tiên hiển thị cho các chiến dịch phức tạp.",
-        tech: ["Laravel", "Vue.js", "AWS", "Elasticsearch"]
-    },
-    {
-        year: "THG 09/2025 – THG 12/2025",
-        role: "Lập trình viên PHP",
-        company: "ASIA DIGITALIZATION",
-        description: "Hệ thống POS (Menas): Xây dựng quản lý nhân viên bằng mã PIN (RBAC). Tích hợp quét mã vạch tra cứu khách hàng thời gian thực. Triển khai thanh toán VietQR tự động và in hóa đơn trực tiếp.",
-        tech: ["Laravel", "jQuery", "MySQL", "VietQR"]
-    },
-    {
-        year: "THG 07/2025 – THG 09/2025",
-        role: "Lập trình viên WordPress",
-        company: "ASIA DIGITALIZATION",
-        description: "Web Đặt chỗ & Doanh nghiệp (Amory, KLIC): Thiết kế giao diện tùy chỉnh và logic booking nâng cao. Phát triển bộ chuyển đổi tiền tệ và tự động đồng bộ dữ liệu khách hàng sang Google Sheets/Excel.",
+        description: "Phát triển website đặt chỗ và doanh nghiệp (Amory, KLIC) với bộ chuyển đổi tiền tệ thời gian thực và tự động đồng bộ dữ liệu khách hàng sang Google Sheets.",
         tech: ["WordPress", "PHP", "JavaScript", "Google API"]
     }
 ]

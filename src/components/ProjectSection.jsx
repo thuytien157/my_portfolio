@@ -49,7 +49,7 @@ export default function ProjectSection() {
         <section className={`py-20 px-6 md:px-20 transition-colors duration-1000 ${isDark ? "bg-[#0a0c10]" : "bg-[#f5f5f5]"}`}>
             <div className="max-w-7xl mx-auto">
                 <div className="flex items-end justify-between mb-16">
-                    <h2 className={`text-6xl md:text-8xl font-black tracking-tighter leading-none uppercase ${isDark ? "text-white" : "text-black"}`}>
+                    <h2 className={`text-4xl sm:text-6xl md:text-8xl font-black tracking-tighter leading-none uppercase ${isDark ? "text-white" : "text-black"}`}>
                         {t("projectsTitle")}
                     </h2>
                     <div className="hidden md:block w-1/3 h-[1px] bg-[#4fd1c5]/30 mb-4" />

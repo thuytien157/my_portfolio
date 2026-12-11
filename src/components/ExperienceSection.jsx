@@ -15,7 +15,7 @@ const ExperienceCard = ({ exp, index, isDark }) => {
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
       transition={{ delay: index * 0.1 }}
-      className="group relative flex gap-8 pb-16"
+      className="group relative flex gap-4 sm:gap-8 pb-12 sm:pb-16"
     >
       <div className="flex flex-col items-center">
         <div className={`text-[10px] font-black font-mono px-2 py-1 border-2 transition-all duration-500
@@ -27,8 +27,8 @@ const ExperienceCard = ({ exp, index, isDark }) => {
         <div className={`w-[2px] flex-1 mt-4 bg-current opacity-10`} />
       </div>
 
-      <div className="relative flex-1 cursor-pointer">
-        <div className={`relative p-8 transition-all duration-500 border ${cardStyles}`}>
+      <div className="relative flex-1">
+        <div className={`relative p-5 sm:p-8 transition-all duration-500 border rounded-xl ${cardStyles}`}>
           
           <div 
             className={`absolute top-0 right-0 px-3 py-1 text-[9px] font-black uppercase tracking-widest
@@ -85,7 +85,7 @@ export default function ExperienceSection() {
 
       <div className="container mx-auto max-w-5xl relative z-10">
         <div className="mb-24">
-          <h2 className={`text-start text-6xl md:text-8xl font-black tracking-tighter uppercase leading-[0.7]
+          <h2 className={`text-start text-4xl sm:text-6xl md:text-8xl font-black tracking-tighter uppercase leading-[0.9]
             ${isDark ? "text-[#4fd1c5]" : "text-white"}`}>
             // {t("experienceTitle")}
           </h2>
