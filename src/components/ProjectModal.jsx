@@ -18,10 +18,10 @@ export default function ProjectModal({ project, isDark, onClose }) {
                 </button>
 
                 <div className="w-full md:w-[60%] h-1/2 md:h-full overflow-y-auto scrollbar-hide bg-black/20">
-                    <img src={project.image} alt="" className="w-full h-auto mb-2" />
+                    <img src={project.image} alt={project.title} className="w-full h-auto mb-2" />
                     
-                    {project.gallery?.map((img, i) => (
-                        <img key={i} src={img} alt="" className="w-full h-auto mb-2 last:mb-0" />
+                    {project.gallery?.filter((img) => img !== project.image).map((img, i) => (
+                        <img key={i} src={img} alt={`${project.title} ${i + 1}`} className="w-full h-auto mb-2 last:mb-0" />
                     ))}
                     <div className="h-20" />
                 </div>
